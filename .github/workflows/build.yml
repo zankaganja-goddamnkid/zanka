@@ -10,7 +10,7 @@ jobs:
           distribution: 'temurin'
           java-version: '17'
       - name: Build
-        run: chmod +x gradlew && ./gradlew assembleDebug
+        run: gradle assembleDebug
       - name: Upload APK
         uses: actions/upload-artifact@v4
         with:
